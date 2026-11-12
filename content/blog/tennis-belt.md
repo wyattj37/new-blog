@@ -6,8 +6,8 @@ tags = [
     "sports"
 ]
 math = true
-featured = true
 hiddenInHomeList = true
+aliases = ["/projects/tennis-belt/"]
 weight = 1
 +++
 Who is the champion of tennis as a matter of direct succession? You can find the website I've made [here](https://tennis-belt.com/).

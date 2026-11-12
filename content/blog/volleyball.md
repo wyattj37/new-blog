@@ -5,9 +5,8 @@ tags = [
     "sports",
     "data analytics"
 ]
-featured = true
-weight = 5
 hiddenInHomeList = true
+aliases = ["/projects/volleyball/"]
 +++
 
 ### Check Out the App

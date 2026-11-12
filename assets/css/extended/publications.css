@@ -1,0 +1,47 @@
+.post-content .publication-list {
+  padding-left: 2rem;
+  margin: 1rem 0 2rem;
+}
+
+.publication-list .publication {
+  padding-left: 0.35rem;
+  margin: 0 0 1.75rem;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.publication-list .publication::marker {
+  content: "[" counter(list-item) "] ";
+  color: var(--secondary);
+  font-size: 0.9rem;
+}
+
+.publication-list .publication-title {
+  margin: 0 0 0.2rem;
+  font-size: inherit;
+  font-weight: 600;
+  line-height: inherit;
+}
+
+.publication-list .publication p {
+  margin: 0;
+}
+
+.publication-list .publication-authors,
+.publication-list .publication-journal {
+  color: var(--secondary);
+}
+
+.publication-list .publication .publication-links {
+  margin-top: 0.25rem;
+  font-size: 0.9rem;
+}
+
+.publication-list .publication-links a {
+  box-shadow: none;
+}
+
+.publication-list .publication-links a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}

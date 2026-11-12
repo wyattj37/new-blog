@@ -22,21 +22,17 @@ menu:
       url: /
       weight: 1
 
+    - name: Research
+      url: /research/
+      weight: 3
+
+    - name: Crosswords
+      url: /crossword/
+      weight: 4
+
     - name: Blog
       url: /blog/
       weight: 2
-    
-    - name: Research
-      url: /research/
-      weight: 2.5
-
-    - name: Projects
-      url: /projects/
-      weight: 3
-
-    - name: Crossword
-      url: /crossword/
-      weight: 4
 
     # - name: Tutoring
     #   url: /tutoring/
@@ -44,7 +40,7 @@ menu:
 
     - name: CV
       url: "/cv.pdf"
-      weight: 6
+      weight: 5
 
 # =============================
 # Markup

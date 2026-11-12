@@ -6,7 +6,7 @@ tags = [
     "simulation"
 ]
 featured = true
-weight = 4
+weight = 6
 math = true
 hiddenInHomeList = true
 +++

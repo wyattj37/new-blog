@@ -7,7 +7,7 @@ tags = [
 ]
 math = true
 featured = true
-weight = 2
+weight = 3
 hiddenInHomeList = true
 +++
 How large of a group do you need so that the chances of two random people sharing a last name is 50%?  <!--more-->

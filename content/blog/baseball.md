@@ -6,7 +6,7 @@ tags = [
     "sports"
 ]
 featured = true
-weight = 1
+weight = 2
 math = true
 hiddenInHomeList = true
 +++

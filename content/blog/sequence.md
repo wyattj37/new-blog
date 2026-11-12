@@ -7,7 +7,7 @@ tags = [
     "board games"
 ]
 featured = true
-weight = 3
+weight = 5
 hiddenInHomeList = true
 +++
 

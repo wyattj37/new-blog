@@ -8,7 +8,7 @@ tags = [
 ]
 math = true
 featured = true
-weight = 1
+weight = 4
 hiddenInHomeList = true
 +++
 

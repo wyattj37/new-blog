@@ -9,34 +9,12 @@
     <lastBuildDate>Sat, 05 Sep 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://wyatt-johnston.com/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>When to Challenge a Pitch in Baseball</title>
-      <link>https://wyatt-johnston.com/blog/baseball/</link>
-      <pubDate>Sat, 05 Sep 2026 00:00:00 +0000</pubDate>
-      <guid>https://wyatt-johnston.com/blog/baseball/</guid>
-      <description>&lt;p&gt;For some reason I put this together as a nice $\LaTeX$ PDF. Not entirely sure why, but that is how it exists now. Perhaps because it got a bit lengthy and involved.&lt;/p&gt;
-&lt;p&gt;Speaking of lengthy and involved, here&amp;rsquo;s the TLDR of 3 main points I think are interesting:&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;How confident should you be that your challenge will succeed to pull the trigger? You need to be about 50% sure.&lt;/li&gt;
-&lt;li&gt;Shown in Figure 2, human umpire accuracy isn&amp;rsquo;t all that it&amp;rsquo;s cracked up to be. Sure, they may get 90% of all calls correct, but on the close calls, they are hardly better flipping a coin.&lt;/li&gt;
-&lt;li&gt;Having rules where you &lt;em&gt;never&lt;/em&gt; challenge is a bad policy. It may seem like a good way to avoid burning a challenge in a low-leverage situation, but in reality you need to be able to capitalize on a bad call whenever it happens.&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;If you&amp;rsquo;re still wanting 12 more pages of insight, continue on ahead.&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>The Tennis Belt</title>
-      <link>https://wyatt-johnston.com/projects/tennis-belt/</link>
+      <link>https://wyatt-johnston.com/blog/tennis-belt/</link>
       <pubDate>Fri, 07 Nov 2025 00:00:00 +0000</pubDate>
-      <guid>https://wyatt-johnston.com/projects/tennis-belt/</guid>
+      <guid>https://wyatt-johnston.com/blog/tennis-belt/</guid>
       <description>&lt;p&gt;Who is the champion of tennis as a matter of direct succession? You can find the website I&amp;rsquo;ve made &lt;a href=&#34;https://tennis-belt.com/&#34;&gt;here&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Inspired by the &lt;a href=&#34;https://www.cfb-belt.com/&#34;&gt;College Football belt&lt;/a&gt;, I started my own tracker for the men and women&amp;rsquo;s tennis belt. Essentially, the first champion on tour is given the belt. When that player is beaten, the winning player takes the belt. As long as the belt-holder wins, they keep the belt until someone comes and usurps them. And so it travels around between the players. It&amp;rsquo;s as simple as that.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>The Rummikub Solver</title>
-      <link>https://wyatt-johnston.com/blog/rummikub/</link>
-      <pubDate>Sat, 02 Aug 2025 00:00:00 +0000</pubDate>
-      <guid>https://wyatt-johnston.com/blog/rummikub/</guid>
-      <description>&lt;h3 id=&#34;addressing-the-problem&#34;&gt;Addressing the Problem&lt;/h3&gt;
-&lt;p&gt;&lt;a href=&#34;https://en.wikipedia.org/wiki/Rummikub&#34; target=&#34;_blank&#34;&gt;Rummikub&lt;/a&gt; is quite a fun game; if you haven&amp;rsquo;t played it, you should. If you have played, you might relate to the feeling of staring at the board and wondering if you truly don&amp;rsquo;t have a move, or if a move is out there and you just can&amp;rsquo;t find it. To fix this, I figured I&amp;rsquo;d build a tool to solve a given board state, and then I&amp;rsquo;ll at least know after-the-fact what the best move would have been.&lt;/p&gt;</description>
     </item>
     <item>
       <title>&#39;PM&#39; (15x15, Themed)</title>
@@ -85,11 +63,18 @@ or as a .puz file
 &lt;/script&gt;</description>
     </item>
     <item>
-      <title>The Birthday Problem for Last Names</title>
-      <link>https://wyatt-johnston.com/blog/surnames/</link>
-      <pubDate>Sat, 01 Mar 2025 00:00:00 +0000</pubDate>
-      <guid>https://wyatt-johnston.com/blog/surnames/</guid>
-      <description>&lt;p&gt;How large of a group do you need so that the chances of two random people sharing a last name is 50%?&lt;/p&gt;</description>
+      <title>When to Challenge a Pitch in Baseball</title>
+      <link>https://wyatt-johnston.com/blog/baseball/</link>
+      <pubDate>Sat, 05 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>https://wyatt-johnston.com/blog/baseball/</guid>
+      <description>&lt;p&gt;For some reason I put this together as a nice $\LaTeX$ PDF. Not entirely sure why, but that is how it exists now. Perhaps because it got a bit lengthy and involved.&lt;/p&gt;
+&lt;p&gt;Speaking of lengthy and involved, here&amp;rsquo;s the TLDR of 3 main points I think are interesting:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;How confident should you be that your challenge will succeed to pull the trigger? You need to be about 50% sure.&lt;/li&gt;
+&lt;li&gt;Shown in Figure 2, human umpire accuracy isn&amp;rsquo;t all that it&amp;rsquo;s cracked up to be. Sure, they may get 90% of all calls correct, but on the close calls, they are hardly better flipping a coin.&lt;/li&gt;
+&lt;li&gt;Having rules where you &lt;em&gt;never&lt;/em&gt; challenge is a bad policy. It may seem like a good way to avoid burning a challenge in a low-leverage situation, but in reality you need to be able to capitalize on a bad call whenever it happens.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;If you&amp;rsquo;re still wanting 12 more pages of insight, continue on ahead.&lt;/p&gt;</description>
     </item>
     <item>
       <title>&#39;Beautiful Game&#39; (15x15, Themed)</title>
@@ -184,13 +169,11 @@ or as a .puz file
 &lt;/script&gt;</description>
     </item>
     <item>
-      <title>The Worst Feasible Sequence AI</title>
-      <link>https://wyatt-johnston.com/blog/sequence/</link>
-      <pubDate>Mon, 24 Mar 2025 00:00:00 +0000</pubDate>
-      <guid>https://wyatt-johnston.com/blog/sequence/</guid>
-      <description>&lt;h3 id=&#34;reasonable-expectations&#34;&gt;Reasonable Expectations&lt;/h3&gt;
-&lt;p&gt;When I first started to make this post, my plan was something much more involved. I was going to replicate the strategies used by the labs that made bots like Pluribus (for poker) and AlphaGo (for go) for the board game Sequence (see &lt;a href=&#34;https://en.wikipedia.org/wiki/Sequence_(game)&#34;&gt;here&lt;/a&gt;).&lt;/p&gt;
-&lt;p&gt;In order to do that, I would need to make a fully functioning Sequence game with all the logic, make the computer play itself over and over for millions of games, record the moves and board states to create training data, use some neural network to evaluate potential moves along with a Monte Carlo Tree Search, and probably many other complicated steps and headaches along the way.&lt;/p&gt;</description>
+      <title>The Birthday Problem for Last Names</title>
+      <link>https://wyatt-johnston.com/blog/surnames/</link>
+      <pubDate>Sat, 01 Mar 2025 00:00:00 +0000</pubDate>
+      <guid>https://wyatt-johnston.com/blog/surnames/</guid>
+      <description>&lt;p&gt;How large of a group do you need so that the chances of two random people sharing a last name is 50%?&lt;/p&gt;</description>
     </item>
     <item>
       <title>&#39;Grand Number&#39; (15x15, Themed)</title>
@@ -239,13 +222,12 @@ or as a .puz file
 &lt;/script&gt;</description>
     </item>
     <item>
-      <title>Stepping on Cracks and Gaussian Noise</title>
-      <link>https://wyatt-johnston.com/blog/crack/</link>
-      <pubDate>Thu, 24 Jul 2025 00:00:00 +0000</pubDate>
-      <guid>https://wyatt-johnston.com/blog/crack/</guid>
-      <description>&lt;h3 id=&#34;stepping-on-cracks-fairly&#34;&gt;Stepping on Cracks Fairly&lt;/h3&gt;
-&lt;p&gt;Whenever I walk down a sidewalk, I have a hard time not thinking about stepping on the cracks. Specifically, I like for my left and right foot to step on a crack the same amount of times. I don&amp;rsquo;t completely obsess over it, but it&amp;rsquo;s always somewhere between the front and back of my mind.&lt;/p&gt;
-&lt;p&gt;When I was on a walk earlier today, it was closer to the front. I made an exaggerated step with my right leg to extend my gait and find a crack where my right foot would land - evening up the crack tally between legs. As I made that step, I began to wonder if you could enumerate the number of crack steps during a walk. At first pass it seemed plausible: your foot size is fixed, your gait is (mostly) fixed, and the distance between cracks is (once again, mostly) fixed. I evenly crack-stepped home and got out the notepad.&lt;/p&gt;</description>
+      <title>The Rummikub Solver</title>
+      <link>https://wyatt-johnston.com/blog/rummikub/</link>
+      <pubDate>Sat, 02 Aug 2025 00:00:00 +0000</pubDate>
+      <guid>https://wyatt-johnston.com/blog/rummikub/</guid>
+      <description>&lt;h3 id=&#34;addressing-the-problem&#34;&gt;Addressing the Problem&lt;/h3&gt;
+&lt;p&gt;&lt;a href=&#34;https://en.wikipedia.org/wiki/Rummikub&#34; target=&#34;_blank&#34;&gt;Rummikub&lt;/a&gt; is quite a fun game; if you haven&amp;rsquo;t played it, you should. If you have played, you might relate to the feeling of staring at the board and wondering if you truly don&amp;rsquo;t have a move, or if a move is out there and you just can&amp;rsquo;t find it. To fix this, I figured I&amp;rsquo;d build a tool to solve a given board state, and then I&amp;rsquo;ll at least know after-the-fact what the best move would have been.&lt;/p&gt;</description>
     </item>
     <item>
       <title>&#39;Judicial Mandate&#39; (15x15, Themed)</title>
@@ -295,13 +277,22 @@ or as a .puz file
 &lt;/script&gt;</description>
     </item>
     <item>
-      <title>Volleyball Data Analytics App</title>
-      <link>https://wyatt-johnston.com/projects/volleyball/</link>
-      <pubDate>Tue, 20 Aug 2024 00:00:00 +0000</pubDate>
-      <guid>https://wyatt-johnston.com/projects/volleyball/</guid>
-      <description>&lt;h3 id=&#34;check-out-the-app&#34;&gt;Check Out the App&lt;/h3&gt;
-&lt;p&gt;You can find the link to the app &lt;a href=&#34;https://wyattjohn.shinyapps.io/fake_vb/&#34;&gt;here&lt;/a&gt;. It serves track data for a college volleyball team.&lt;/p&gt;
-&lt;p&gt;The keen eye might notice there are only four players, two of which have been dead for centuries and none of which play college volleyball. I scrambled some real games played and created the two of us as players to demonstrate how the app works. Just imagine that the pages include lots of real players from lots of real college teams. I stripped the actual data used on the app because the team I worked with will be using it hopefully to their competitive advantage.&lt;/p&gt;</description>
+      <title>The Worst Feasible Sequence AI</title>
+      <link>https://wyatt-johnston.com/blog/sequence/</link>
+      <pubDate>Mon, 24 Mar 2025 00:00:00 +0000</pubDate>
+      <guid>https://wyatt-johnston.com/blog/sequence/</guid>
+      <description>&lt;h3 id=&#34;reasonable-expectations&#34;&gt;Reasonable Expectations&lt;/h3&gt;
+&lt;p&gt;When I first started to make this post, my plan was something much more involved. I was going to replicate the strategies used by the labs that made bots like Pluribus (for poker) and AlphaGo (for go) for the board game Sequence (see &lt;a href=&#34;https://en.wikipedia.org/wiki/Sequence_(game)&#34;&gt;here&lt;/a&gt;).&lt;/p&gt;
+&lt;p&gt;In order to do that, I would need to make a fully functioning Sequence game with all the logic, make the computer play itself over and over for millions of games, record the moves and board states to create training data, use some neural network to evaluate potential moves along with a Monte Carlo Tree Search, and probably many other complicated steps and headaches along the way.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Stepping on Cracks and Gaussian Noise</title>
+      <link>https://wyatt-johnston.com/blog/crack/</link>
+      <pubDate>Thu, 24 Jul 2025 00:00:00 +0000</pubDate>
+      <guid>https://wyatt-johnston.com/blog/crack/</guid>
+      <description>&lt;h3 id=&#34;stepping-on-cracks-fairly&#34;&gt;Stepping on Cracks Fairly&lt;/h3&gt;
+&lt;p&gt;Whenever I walk down a sidewalk, I have a hard time not thinking about stepping on the cracks. Specifically, I like for my left and right foot to step on a crack the same amount of times. I don&amp;rsquo;t completely obsess over it, but it&amp;rsquo;s always somewhere between the front and back of my mind.&lt;/p&gt;
+&lt;p&gt;When I was on a walk earlier today, it was closer to the front. I made an exaggerated step with my right leg to extend my gait and find a crack where my right foot would land - evening up the crack tally between legs. As I made that step, I began to wonder if you could enumerate the number of crack steps during a walk. At first pass it seemed plausible: your foot size is fixed, your gait is (mostly) fixed, and the distance between cracks is (once again, mostly) fixed. I evenly crack-stepped home and got out the notepad.&lt;/p&gt;</description>
     </item>
     <item>
       <title>How Badly Can You Win a Tennis Match?</title>
@@ -311,6 +302,15 @@ or as a .puz file
       <description>&lt;p&gt;On winning ugly.&lt;/p&gt;
 &lt;h3 id=&#34;linearity-of-scoring-in-sports&#34;&gt;Linearity of Scoring in Sports&lt;/h3&gt;
 &lt;p&gt;People who enjoy tennis are likely to know that you don&amp;rsquo;t have to win more points than your opponent to win a given match. Tennis is scored non-linearly, meaning the points you win don&amp;rsquo;t have a direct, linear relationship with the outcome of the match. In basketball, a linearly-scored game, if you have more points than your oponnent at the end of regulation, then you win. In tennis, on the other hand, individual points will only win you games, which win you sets, which &lt;em&gt;actually&lt;/em&gt; win you matches.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Volleyball Data Analytics App</title>
+      <link>https://wyatt-johnston.com/blog/volleyball/</link>
+      <pubDate>Tue, 20 Aug 2024 00:00:00 +0000</pubDate>
+      <guid>https://wyatt-johnston.com/blog/volleyball/</guid>
+      <description>&lt;h3 id=&#34;check-out-the-app&#34;&gt;Check Out the App&lt;/h3&gt;
+&lt;p&gt;You can find the link to the app &lt;a href=&#34;https://wyattjohn.shinyapps.io/fake_vb/&#34;&gt;here&lt;/a&gt;. It serves track data for a college volleyball team.&lt;/p&gt;
+&lt;p&gt;The keen eye might notice there are only four players, two of which have been dead for centuries and none of which play college volleyball. I scrambled some real games played and created the two of us as players to demonstrate how the app works. Just imagine that the pages include lots of real players from lots of real college teams. I stripped the actual data used on the app because the team I worked with will be using it hopefully to their competitive advantage.&lt;/p&gt;</description>
     </item>
     <item>
       <title>HRV and the WHOOP Recovery Model: Estimating Feature Importance</title>
